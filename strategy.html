@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>旅游攻略 - 悠游视界</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/strategy.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 复用header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-compass"></i>
+                <h1>悠游视界</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="destination.html">目的地推荐</a></li>
+                    <li><a href="strategy.html" class="active">旅游攻略</a></li>
+                    <li><a href="#">游记分享</a></li>
+                    <li><a href="#">联系我们</a></li>
+                </ul>
+            </nav>
+            <div class="search-box">
+                <input type="text" placeholder="搜索攻略、游记等">
+                <button type="submit">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 页面标题区域 -->
+        <section class="page-header">
+            <div class="container">
+                <h1>旅游攻略</h1>
+                <div class="breadcrumb">
+                    <a href="index.html">首页</a> / <span>旅游攻略</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 攻略分类导航 -->
+        <section class="strategy-nav">
+            <div class="container">
+                <div class="nav-grid">
+                    <a href="#" class="nav-item">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <span>路线规划</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i class="fas fa-utensils"></i>
+                        <span>美食指南</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i class="fas fa-hotel"></i>
+                        <span>住宿推荐</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i class="fas fa-plane"></i>
+                        <span>交通出行</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span>购物攻略</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i class="fas fa-camera"></i>
+                        <span>拍照技巧</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 主要内容区域 -->
+        <section class="strategy-content">
+            <div class="container">
+                <div class="content-layout">
+                    <!-- 左侧攻略列表 -->
+                    <div class="main-content">
+                        <!-- 精选攻略 -->
+                        <div class="featured-strategy">
+                            <h2>精选攻略</h2>
+                            <div class="strategy-grid">
+                                <article class="strategy-card large">
+                                    <div class="card-image">
+                                        <img src="images/云南.jpg" alt="云南攻略">
+                                        <div class="card-category">路线规划</div>
+                                    </div>
+                                    <div class="card-content">
+                                        <h3>云南经典环线15日游完全攻略</h3>
+                                        <p>昆明-大理-丽江-香格里拉深度游玩路线推荐，含详细行程安排和预算...</p>
+                                        <div class="card-meta">
+                                            <span><i class="far fa-eye"></i> 12,345</span>
+                                            <span><i class="far fa-heart"></i> 789</span>
+                                            <span><i class="far fa-comment"></i> 56</span>
+                                        </div>
+                                    </div>
+                                </article>
+                                <!-- 更多精选攻略卡片 -->
+                            </div>
+                        </div>
+
+                        <!-- 最新攻略 -->
+                        <div class="latest-strategy">
+                            <h2>最新攻略</h2>
+                            <div class="strategy-list">
+                                <article class="strategy-item">
+                                    <div class="item-image">
+                                        <img src="images/杭州.jpg" alt="杭州攻略">
+                                    </div>
+                                    <div class="item-content">
+                                        <div class="item-category">美食指南</div>
+                                        <h3>杭州必吃美食TOP10</h3>
+                                        <p>探寻杭州地道美食，从早茶点心到夜市小吃，带你品尝最地道的杭帮菜...</p>
+                                        <div class="item-meta">
+                                            <span class="author">
+                                                <img src="images/微信图片_20240925191120.jpg" alt="作者头像">
+                                                美食达人
+                                            </span>
+                                            <span class="date">2024-03-25</span>
+                                        </div>
+                                    </div>
+                                </article>
+                                <!-- 更多攻略列表项 -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 右侧边栏 -->
+                    <aside class="sidebar">
+                        <!-- 热门标签 -->
+                        <div class="sidebar-section">
+                            <h3 class="sidebar-title">热门标签</h3>
+                            <div class="tag-cloud">
+                                <a href="#" class="tag">自驾游</a>
+                                <a href="#" class="tag">摄影技巧</a>
+                                <a href="#" class="tag">美食</a>
+                                <a href="#" class="tag">民宿</a>
+                                <a href="#" class="tag">徒步</a>
+                                <a href="#" class="tag">亲子游</a>
+                            </div>
+                        </div>
+
+                        <!-- 热门作者 -->
+                        <div class="sidebar-section">
+                            <h3 class="sidebar-title">热门作者</h3>
+                            <div class="author-list">
+                                <a href="#" class="author-item">
+                                    <img src="images/微信图片_20241031193630.jpg" alt="作者头像">
+                                    <div class="author-info">
+                                        <h4>旅行摄影师</h4>
+                                        <p>已发布 56 篇攻略</p>
+                                    </div>
+                                </a>
+                                <!-- 更多作者 -->
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 复用footer -->
+    <footer class="footer">
+        <!-- 复用现有footer内容 -->
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html> 

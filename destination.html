@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>目的地推荐 - 悠游视界</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/destination.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 复用首页的header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-compass"></i>
+                <h1>悠游视界</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="destination.html" class="active">目的地推荐</a></li>
+                    <li><a href="strategy.html">旅游攻略</a></li>
+                    <li><a href="#">游记分享</a></li>
+                    <li><a href="#">联系我们</a></li>
+                </ul>
+            </nav>
+            <div class="search-box">
+                <input type="text" placeholder="搜索景点、城市等">
+                <button type="submit">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 页面标题区域 -->
+        <section class="page-header">
+            <div class="container">
+                <h1>目的地推荐</h1>
+                <div class="breadcrumb">
+                    <a href="index.html">首页</a> / <span>目的地推荐</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 目的地筛选区 -->
+        <section class="filter-section">
+            <div class="container">
+                <div class="filter-group">
+                    <h3>按地区筛选：</h3>
+                    <div class="filter-options">
+                        <button class="filter-btn active">全部</button>
+                        <button class="filter-btn">华东</button>
+                        <button class="filter-btn">华南</button>
+                        <button class="filter-btn">华北</button>
+                        <button class="filter-btn">西南</button>
+                        <button class="filter-btn">西北</button>
+                        <button class="filter-btn">东北</button>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <h3>按主题筛选：</h3>
+                    <div class="filter-options">
+                        <button class="filter-btn active">全部</button>
+                        <button class="filter-btn">自然风光</button>
+                        <button class="filter-btn">人文古迹</button>
+                        <button class="filter-btn">美食之旅</button>
+                        <button class="filter-btn">海岛度假</button>
+                        <button class="filter-btn">城市观光</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 热门推荐区域 -->
+        <section class="featured-destinations">
+            <div class="container">
+                <h2 class="section-title">热门目的地</h2>
+                <div class="featured-grid">
+                    <div class="featured-card large">
+                        <img src="images/云南.jpg" alt="云南">
+                        <div class="featured-content">
+                            <h3>云南精选</h3>
+                            <p>大理、丽江、香格里拉黄金路线</p>
+                            <div class="featured-meta">
+                                <span><i class="fas fa-calendar"></i> 推荐游玩: 7-10天</span>
+                                <span><i class="fas fa-user-friends"></i> 最适合: 休闲度假</span>
+                            </div>
+                            <a href="#" class="btn-view">查看路线</a>
+                        </div>
+                    </div>
+                    <div class="featured-card">
+                        <img src="images/西藏.jpg" alt="西藏">
+                        <div class="featured-content">
+                            <h3>西藏朝圣</h3>
+                            <p>拉萨、林芝、纳木错深度游</p>
+                        </div>
+                    </div>
+                    <div class="featured-card">
+                        <img src="images/厦门.jpg" alt="厦门">
+                        <div class="featured-content">
+                            <h3>厦门海岸</h3>
+                            <p>鼓浪屿、环岛路文艺游</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 目的地列表区域 -->
+        <section class="destinations-list">
+            <div class="container">
+                <div class="destinations-layout">
+                    <!-- 左侧目的地列表 -->
+                    <div class="main-content">
+                        <div class="destination-grid">
+                            <!-- 目的地卡片 -->
+                            <div class="destination-card" data-page="1">
+                                <div class="card-image">
+                                    <img src="images/大理.jpg" alt="大理">
+                                    <div class="card-tag">云南</div>
+                                </div>
+                                <div class="card-content">
+                                    <h3>大理古城</h3>
+                                    <div class="card-meta">
+                                        <span><i class="fas fa-map-marker-alt"></i> 云南省大理市</span>
+                                        <span><i class="fas fa-thumbs-up"></i> 推荐指数：4.8</span>
+                                    </div>
+                                    <p>风花雪月的浪漫之城，苍山洱海间尽享惬意时光。这里有古朴的白族建筑，清澈的洱海，巍峨的苍山，是休闲度假的理想之选。</p>
+                                    <div class="card-features">
+                                        <span class="feature-tag">人文古迹</span>
+                                        <span class="feature-tag">自然风光</span>
+                                        <span class="feature-tag">美食之都</span>
+                                    </div>
+                                    <a href="#" class="btn-details">查看详情</a>
+                                </div>
+                            </div>
+                            <!-- 其他卡片保持相同结构 -->
+                        </div>
+                    </div>
+
+                    <!-- 右侧边栏 -->
+                    <div class="sidebar">
+                        <!-- 热门排行 -->
+                        <div class="sidebar-section">
+                            <h3 class="sidebar-title">热门排行</h3>
+                            <div class="ranking-list">
+                                <div class="ranking-item">
+                                    <span class="rank">1</span>
+                                    <img src="images/大理.jpg" alt="大理">
+                                    <div class="ranking-info">
+                                        <h4>大理古城</h4>
+                                        <p>月访问量：45,678</p>
+                                    </div>
+                                </div>
+                                <div class="ranking-item">
+                                    <span class="rank">2</span>
+                                    <img src="images/丽江.jpg" alt="丽江">
+                                    <div class="ranking-info">
+                                        <h4>丽江古城</h4>
+                                        <p>月访问量：42,356</p>
+                                    </div>
+                                </div>
+                                <div class="ranking-item">
+                                    <span class="rank">3</span>
+                                    <img src="images/杭州.jpg" alt="杭州">
+                                    <div class="ranking-info">
+                                        <h4>西湖景区</h4>
+                                        <p>月访问量：38,967</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 最新资讯 -->
+                        <div class="sidebar-section">
+                            <h3 class="sidebar-title">最新资讯</h3>
+                            <div class="news-list">
+                                <a href="#" class="news-item">
+                                    <div class="news-date">
+                                        <span class="day">25</span>
+                                        <span class="month">3月</span>
+                                    </div>
+                                    <div class="news-content">
+                                        <h4>2024年最佳旅游季节出游指南</h4>
+                                        <p>春暖花开，各地景区迎来旅游旺季...</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="news-item">
+                                    <div class="news-date">
+                                        <span class="day">23</span>
+                                        <span class="month">3月</span>
+                                    </div>
+                                    <div class="news-content">
+                                        <h4>特色民宿推荐：感受不一样的住宿体验</h4>
+                                        <p>精选各地独具特色的主题民宿...</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- 天气预报 -->
+                        <div class="sidebar-section">
+                            <h3 class="sidebar-title">热门目的地天气</h3>
+                            <div class="weather-list">
+                                <div class="weather-item">
+                                    <i class="fas fa-sun"></i>
+                                    <div class="weather-info">
+                                        <h4>大理</h4>
+                                        <p>晴 22°C</p>
+                                    </div>
+                                </div>
+                                <div class="weather-item">
+                                    <i class="fas fa-cloud-sun"></i>
+                                    <div class="weather-info">
+                                        <h4>丽江</h4>
+                                        <p>多云 18°C</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 旅行攻略区域 -->
+        <section class="travel-tips">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">实用攻略</h2>
+                    <a href="#" class="view-all">查看更多 <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <h3>最佳旅行时间</h3>
+                        <ul>
+                            <li>春季：3-5月，适合赏花和踏青</li>
+                            <li>夏季：避暑胜地推荐</li>
+                            <li>秋季：最适合拍照的季节</li>
+                            <li>冬季：温泉和滑雪胜地</li>
+                        </ul>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-suitcase-rolling"></i>
+                        </div>
+                        <h3>行前准备</h3>
+                        <ul>
+                            <li>必备证件和保险</li>
+                            <li>季节性衣物建议</li>
+                            <li>摄影器材准备</li>
+                            <li>必备药品清单</li>
+                        </ul>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-map-marked-alt"></i>
+                        </div>
+                        <h3>交通指南</h3>
+                        <ul>
+                            <li>各地机场交通攻略</li>
+                            <li>火车站换乘指南</li>
+                            <li>景区间交通推荐</li>
+                            <li>包车及自驾建议</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 分页导航 -->
+        <section class="pagination">
+            <div class="container">
+                <div class="pagination-controls">
+                    <a href="#" class="page-btn prev" data-page="prev"><i class="fas fa-chevron-left"></i></a>
+                    <a href="#" class="page-btn active" data-page="1">1</a>
+                    <a href="#" class="page-btn" data-page="2">2</a>
+                    <a href="#" class="page-btn" data-page="3">3</a>
+                    <a href="#" class="page-btn" data-page="4">4</a>
+                    <a href="#" class="page-btn" data-page="5">5</a>
+                    <span class="page-dots">...</span>
+                    <a href="#" class="page-btn" data-page="10">10</a>
+                    <a href="#" class="page-btn next" data-page="next"><i class="fas fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 复用首页的footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="copyright">
+                <p>Copyright © 悠游视界 All Rights Reserved 2024</p>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-weixin"></i></a>
+                <a href="#"><i class="fab fa-weibo"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+            <div class="friend-links">
+                <a href="#">合作伙伴</a> | 
+                <a href="#">景点官网</a> | 
+                <a href="#">旅游资讯</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/destination.js"></script>
+</body>
+</html> 

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>悠游视界 - 您的旅游指南</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 头部导航区 -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-compass"></i>
+                <h1>悠游视界</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#" class="active">首页</a></li>
+                    <li><a href="destination.html">目的地推荐</a></li>
+                    <li><a href="strategy.html">旅游攻略</a></li>
+                    <li><a href="#">游记分享</a></li>
+                    <li><a href="#">联系我们</a></li>
+                </ul>
+            </nav>
+            <div class="search-box">
+                <input type="text" placeholder="搜索景点、城市等">
+                <button type="submit">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主体内容区 -->
+    <main>
+        <!-- 轮播图区域 -->
+        <section class="carousel">
+            <div class="carousel-container">
+                <div class="carousel-slide active">
+                    <img src="images/雪山.jpg" alt="梅里雪山日出">
+                    <div class="carousel-caption">
+                        <h2>梅里雪山日出</h2>
+                        <p>神圣而壮丽，日出时分的美景让人心醉神迷，是众多摄影爱好者的天堂</p>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="images/巴厘岛.jpeg" alt="巴厘岛海滩">
+                    <div class="carousel-caption">
+                        <h2>巴厘岛海滨风光</h2>
+                        <p>碧海蓝天，椰林沙滩，尽享热带海岛的惬意时光</p>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="images/欧洲小镇.jpg" alt="欧洲小镇">
+                    <div class="carousel-caption">
+                        <h2>童话般的欧洲小镇</h2>
+                        <p>漫步在历史悠久的石板路上，感受中世纪的浪漫情怀</p>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="images/梯田.jpg" alt="梯田">
+                    <div class="carousel-caption">
+                        <h2>元阳梯田</h2>
+                        <p>层层叠叠的梯田，勾勒出大自然最美的曲线</p>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="images/沙漠.jpg" alt="沙漠">
+                    <div class="carousel-caption">
+                        <h2>撒哈拉沙漠</h2>
+                        <p>金色的沙丘绵延不绝，体验神秘的沙漠文化</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+            <div class="carousel-indicators">
+                <span class="active"></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </section>
+
+        <!-- 热门目的地推荐区域 -->
+        <section class="destinations">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">热门目的地推荐</h2>
+                    <a href="destination.html" class="view-all">查看更多 <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="destination-grid">
+                    <div class="destination-card">
+                        <a href="destination.html">
+                            <img src="images/大理.jpg" alt="大理">
+                        </a>
+                        <h3>大理</h3>
+                        <p>风花雪月的浪漫之城，苍山洱海间尽享惬意时光</p>
+                        <a href="destination.html" class="btn-details">查看详情</a>
+                    </div>
+                    <div class="destination-card">
+                        <img src="images/丽江.jpg" alt="丽江">
+                        <h3>丽江</h3>
+                        <p>古城小巷中邂逅纳西文化，感受高原古城的独特魅力</p>
+                    </div>
+                    <div class="destination-card">
+                        <img src="images/杭州.jpg" alt="杭州">
+                        <h3>杭州</h3>
+                        <p>西湖十景，人间天堂，诗意江南的完美写照</p>
+                    </div>
+                    <div class="destination-card">
+                        <img src="images/张家界.jpg" alt="张家界">
+                        <h3>张家界</h3>
+                        <p>峰林耸立，云雾缭绕，犹如置身仙境般的震撼</p>
+                    </div>
+                    <div class="destination-card">
+                        <img src="images/青海.jfif" alt="青海">
+                        <h3>青海</h3>
+                        <p>青海湖畔看日落，感受高原的壮美与静谧</p>
+                    </div>
+                    <div class="destination-card">
+                        <img src="images/厦门.jpg" alt="厦门">
+                        <h3>厦门</h3>
+                        <p>漫步鼓浪屿，品味闽南文化与海岛风情</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 旅游资讯与攻略区域 -->
+        <section class="travel-info">
+            <div class="container">
+                <h2 class="section-title">最新旅游资讯与攻略</h2>
+                <div class="article-list">
+                    <article class="article-item">
+                        <i class="fas fa-utensils"></i>
+                        <div class="article-content">
+                            <h3>大理美食攻略：舌尖上的云南</h3>
+                            <time>2024-03-20</time>
+                        </div>
+                    </article>
+                    <!-- 其他文章项... -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 底部版权区 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="copyright">
+                <p>Copyright © 悠游视界 All Rights Reserved 2024</p>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-weixin"></i></a>
+                <a href="#"><i class="fab fa-weibo"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+            <div class="friend-links">
+                <a href="#">合作伙伴</a> | 
+                <a href="#">景点官网</a> | 
+                <a href="#">旅游资讯</a>
+            </div>
+        </div>
+    </footer>
+    <script src="scripts/main.js"></script>
+</body>
+</html> 
